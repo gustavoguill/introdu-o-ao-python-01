@@ -1,1 +1,2 @@
-# introdu-o-ao-python-01
+## Jogo De Advinhacao
+Projeto do curso de introdução ao Python da Alura
